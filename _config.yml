@@ -39,7 +39,7 @@ collections:
   posts:
     title: Main Page # Needed for Siteleaf
     output: true
-    description: "I am changing things lets see what happens" # The post list page content
+    description: "This is the main page for the game Can All You Can" # The post list page content
 
 # 6. Jekyll collections settings
 defaults:
