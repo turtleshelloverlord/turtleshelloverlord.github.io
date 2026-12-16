@@ -37,7 +37,7 @@ timezone: Europe/London # Timezone for blog posts and alike
 # 5. Collections
 collections:
   posts:
-    title: Gameplay # Needed for Siteleaf
+    title: Main Page # Needed for Siteleaf
     output: true
     description: "I am changing things lets see what happens" # The post list page content
 
