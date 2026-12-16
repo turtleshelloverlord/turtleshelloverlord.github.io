@@ -1,9 +1,9 @@
 ---
-title: Who is Dana Carvey?
+title: Act One
 category: People
 ---
 
-Dana Thomas Carvey (born June 2, 1955) is a performer and stand-up comedian known for their work as a cast member on Saturday Night Live and for playing the role of Garth Algar in the Wayne's World films.
+The game is split into two acts click here to learn about act one.
 
 <!-- more -->
 
