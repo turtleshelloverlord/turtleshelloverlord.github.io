@@ -3,7 +3,7 @@ title: About Can-All-You-Can
 ---
 
 ## How do you play?
-#### Unfourtantly we do not have a working version of the game but we can go over how the game would be played
+#### Unfortunately we do not have a working version of the game but we can go over how the game would be played
 
 ### Farming
 #### The farming will be fairly simple with the player making sure the plants are watered, fed and getting enough sunlight. Some plants will even get a bonus by being next to each other resulting in both a bigger harvest and less work needed to keep them happy.
